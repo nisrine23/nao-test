@@ -1,0 +1,35 @@
+# Configuration documentation:
+# https://docs.getnao.io/nao-agent/context-builder/configuration#nao_config-yaml
+
+project_name: pompes-nao
+databases:
+- type: duckdb
+  name: duckdb-local
+  include: []
+  exclude: []
+  allow_listed_only: false
+  exclude_columns: []
+  preview_max_value_length: 1000
+  templates:
+  - columns
+  - preview
+  - ai_summary
+  # - profiling  -- Adds profiling of your data in agent context
+  # - query_history  -- Pulls most frequent queries / joins on each table
+  query_history_exclude_patterns: []
+  profiling:
+    refresh_policy: always
+    interval_days: 7
+  ai_summary:
+    refresh_policy: always
+    interval_days: 7
+  path: "C:/Users/user/Desktop/nao-test/pompes.duckdb"
+repos: []
+# An LLM provider edited in the app (Settings > Project > Models) is stored in the app
+# database and takes precedence over this block until it is deleted there.
+llm:
+  providers:
+  - provider: gemini
+    api_key: VOTRE_CLE_ICI
+    models: []
+  annotation_model: gemini-flash-latest

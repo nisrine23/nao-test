@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "schemas": {
+    "main": {
+      "pompes": [
+        {
+          "name": "repere",
+          "type": "string"
+        },
+        {
+          "name": "client",
+          "type": "string"
+        },
+        {
+          "name": "type_pompe",
+          "type": "string"
+        },
+        {
+          "name": "fluide",
+          "type": "string"
+        },
+        {
+          "name": "debit_m3h",
+          "type": "float64"
+        },
+        {
+          "name": "hauteur_m",
+          "type": "float64"
+        },
+        {
+          "name": "puissance_kw",
+          "type": "float64"
+        },
+        {
+          "name": "materiau_corps",
+          "type": "string"
+        }
+      ]
+    }
+  }
+}
